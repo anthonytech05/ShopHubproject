@@ -1,0 +1,349 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav h1{
+    color: black;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    position: fixed;
+    width: 100%;
+    background-color: white;
+}
+
+.link{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.link li a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: lighter;
+}
+
+.link a:hover{
+    color: red;
+}
+
+.icons{
+    display: flex;
+    gap: 20px;
+}
+
+.btn{
+    background: none;
+    border: none;
+    font-size: 20px;
+    /* position: relative; */
+}
+
+.cart{
+    position: absolute;
+    top: 25%;
+    color: red;
+}
+/* nav ends here */
+
+
+.hero{
+    background:rgb(6, 35, 114);
+    color: white;
+    padding: 100px;
+    text-align: center;
+    margin:30px 0;
+}
+
+.hero-section h2{
+    font-size: 70px;
+    padding-top: 50px;
+}
+
+.hero-section p{
+    font-size: 25px;
+    margin: 20px 0;
+}
+
+.btn2{
+    padding: 20px 25px;
+    margin: 20px 0;
+    color: blue;
+    background-color: white;
+    font-size: 800;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+}
+
+.btn2:hover{
+     transform: translateY(-5px);
+     box-shadow: 0 5px 15px rgba(105, 98, 98, 0.2);
+}
+/* section ends here */
+
+ 
+main h2{
+    text-align: center;
+    font-size: 35px;
+    margin:40px o;
+ }
+
+ .grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 50px;
+    gap: 20px;
+ }
+
+ .grid-card{
+    background: #f3f4f6;
+    padding: 50px;
+    text-align: center;
+    border-radius: 10px;
+ }
+
+ .grid-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(10, 0, 0, 0.1);
+ }
+
+ .grid-icon{
+    font-size: 100px;
+    margin-bottom: 5px;
+ }
+
+ .grid-card h3{
+    font-size: 30px;
+    font-weight: lighter;
+    color: rgb(16, 48, 190);
+ }
+
+ .grid-card p{
+    font-size: 20px;
+ }
+/* main ends here */
+
+
+article h2{
+    font-size: 35px;
+    text-align: center;
+    margin: 40px 0;
+    
+}
+
+.product-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+    padding: 50px;
+}
+
+.product-item{
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(37, 30, 30, 0.1);
+    padding: 20px;
+}
+
+.product-item:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.product-img{
+    width: 100%;
+    height: 250px;
+    background: rgba(201, 200, 200, 0.89);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 100px;
+}
+
+.product-card{
+    padding: 10px;
+}
+
+.product-card h3{
+    font-size: 25px;
+    font-weight: lighter;
+    color: rgb(14, 14, 161);
+}
+
+.product-card p{
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.product-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price{
+    font-size: 20px;
+    font-weight: bold;
+    color: blue;
+}
+
+.btn8{
+    padding: 10px 20px;
+    background: rgb(0, 0, 255);
+    color: white;
+    border-radius: 5px;
+    font-size: 600;
+    border: none;
+}
+/* article ends here */
+
+section{
+    background: rgb(7, 10, 54);
+    text-align: center;
+    color: white;
+    padding: 50px 0;
+}
+
+section h2{
+    font-size: 35px;
+}
+
+section p{
+    font-size: 20px;
+    padding: 20px 0;
+
+}
+
+section input{
+    width: 600px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.btn9{
+    width: 600px;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 20px;
+    background: rgb(2, 2, 184);
+    color: white;
+    border: none;
+}
+/* section ends here */
+
+footer{
+    display: flex;
+    justify-content: space-around;
+    background: rgb(5, 5, 32);
+    padding: 20px 30px;
+    gap: 40px;
+}
+
+
+.footers h3{
+    font-size: 20px;
+    color: blue;
+    margin: 10px 0;
+}
+
+.footers p{
+    width: 50%;
+    color: white;
+}
+
+.footers li{
+    list-style: none;
+    
+}
+
+.footers li a{
+    text-decoration: none;
+    color: grey;
+    line-height: 2;
+}
+
+.footers li a:hover{
+    color: white;
+}
+
+.footer-bottom{
+    color: white;
+    padding-top: 15px;
+    border-top: 1px solid #374151;
+}
+
+
+
+
+
+
+
+@media screen and (max-width:850px){
+    body{
+        overflow-x: hidden;
+    }
+    
+    
+    .link{
+        display: none;
+    }
+
+    nav h1{
+        font-size: 40px;
+    }
+
+
+    .hero-section h2{
+         font-size: 50px;
+         padding-top: 50px;
+    
+    }
+
+    .hero-section p{
+          font-size: 25px;
+          margin: 10px 0;
+
+    }
+
+    .grid{
+        grid-template-columns: 1fr;
+    }
+
+    .product-grid{
+        grid-template-columns: 1fr;
+    }
+
+    section input{
+         width: 350px;
+    }
+
+    .btn9{
+        width: 350px;
+    }
+
+    footer{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footers p{
+        width: 100%;
+    }
+
+
+
+
+}
+
+
