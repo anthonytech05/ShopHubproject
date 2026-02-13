@@ -16,8 +16,10 @@ nav{
     align-items: center;
     padding: 20px;
     position: fixed;
+    top: 0;
     width: 100%;
     background-color: white;
+    z-index:1 ;
 }
 
 .link{
